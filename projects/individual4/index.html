@@ -3,8 +3,9 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Gracie's Portfolio</title>
+        <title>Modestly MCM | Mid-Century Modern Design</title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
 
     <body>
@@ -15,10 +16,128 @@
             </a>
         </div>
 
-        <main class="coming-soon">
-            <h1>Coming Soon!</h1>
-            <p>This project is currently in progress. Check back soon to see more!</p>
+        <header class="header">
 
-            <img src="loading.jpg" alt="loading symbol" class="loading-img">
+            <nav class="navbar">
+                <a href="index.html" class="logo">MMCM</a>
+
+                <button class="menu-toggle" id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="discover.html">DISCOVER MCM</a>
+                <a href="everyday.html">EVERYDAY DESIGN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+
+            <section class="hero">
+
+                <img src="header.jpg" alt="Mid-century modern leather and wood chair" class="hero-img">
+
+                <div class="hero-content">
+
+                    <h1>Bringing a little mid-century to modern living.</h1>
+
+                </div>
+
+            </section>
+
+        </header>
+
+        <main>
+
+            <section class="intro-content">
+
+                <div class="intro-row">
+
+                    <div class="intro-img">
+                        <img src="intro.jpg" alt="Mid-century modern architecture surrounded by nature">
+                    </div>
+
+                    <div class="intro-text">
+
+                        <h2>WHAT IS MID-CENTURY MODERN?</h2>
+
+                        <p>Rooted in simplicity, functionality, and organic
+                        forms, mid-century modern design continues to
+                        influence the way we create and decorate our homes.
+                        </p>
+
+                        <a href="discover.html" class="button-link">DISCOVER THE STYLE →</a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="home-design">
+
+                <div class="design-images">
+                    <img src="sofa.jpg" alt="Yellow fabric sofa with green background">
+                    <img src="bedroom.jpg" alt="Neutral bedroom with wood paneled wall">
+                    <img src="dining.jpg" alt="Dining room with wooden chairs and table">
+                </div>
+
+                <h2>BRINGING MID-CENTURY HOME</h2>
+
+                <a href="everyday.html" class="button-link">EXPLORE EVERYDAY DESIGN →</a>
+
+            </section>
+
+            <section class="details-content">
+
+                <div class="details-row">
+
+                    <div class="details-text">
+                        <h2>GET TO KNOW US</h2>
+
+                        <p>Get to know the people and inspiration behind Modestly 
+                            Mid-Century Modern. Learn more about our vision, our love 
+                            for timeless design, and what inspired us to create a space 
+                            dedicated to all things mid-century modern.</p>
+
+                        <a href="about.html" class="button-link">LEARN MORE →</a>
+                    </div>
+
+                    <div class="details-img">
+                        <img src="about.jpg" alt="A vintage orange typewriter sitting on top of a wooden desk">
+                    </div>
+                </div>
+
+            </section>
+
         </main>
+
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">MMCM</a>
+
+                    <p>© 2026 Modestly MCM. All rights reserved.</p>
+                </div>
+                
+
+                <ul class="footer-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="discover.html">DISCOVER MCM</a></li>
+                    <li><a href="everyday.html">EVERYDAY DESIGN</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            
+        </footer>
+
     </body>
+</html>
